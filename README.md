@@ -13,8 +13,3 @@ Introduction to Data Science 강의 내용을 강의별로 정리한 노트입�
 | 07 | [Embedding and Representation Learning(임베딩과 표현 학습)](07_Embedding_and_Representation_Learning/07_%EC%9E%84%EB%B2%A0%EB%94%A9%EA%B3%BC_%ED%91%9C%ED%98%84_%ED%95%99%EC%8A%B5_%EC%A0%95%EB%A6%AC.md) |
 | 08 | [Models for Sequence Analysis(시퀀스 분석 모델)](08_Models_for_Sequence_Analysis/08_%EC%8B%9C%ED%80%80%EC%8A%A4_%EB%B6%84%EC%84%9D_%EB%AA%A8%EB%8D%B8_%EC%A0%95%EB%A6%AC.md) |
 | 09 | [Attention, Transformers and Language Models(어텐션, 트랜스포머와 언어 모델)](09_Attention_Transformers_and_Language_Models/09_%EC%96%B4%ED%85%90%EC%85%98_%ED%8A%B8%EB%9E%9C%EC%8A%A4%ED%8F%AC%EB%A8%B8%EC%99%80_%EC%96%B8%EC%96%B4_%EB%AA%A8%EB%8D%B8_%EC%A0%95%EB%A6%AC.md) |
-
-## 폴더 구성
-
-- 강의마다 폴더가 하나씩 있고, 폴더 안에 정리 노트(`.md`)와 그 노트에서 쓰는 그림 폴더가 함께 들어 있습니다.
-- 수식은 GitHub의 수식 표기(인라인 `` $`...`$ ``, 블록 ` ```math `)로 작성되어 GitHub에서 바로 렌더링됩니다.
